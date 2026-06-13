@@ -16,9 +16,9 @@
     "preinstall": "npx only-allow pnpm"
   },
   "dependencies": {
-    "h3": "^1.10.0",
+    "h3": "^1.15.9",
     "jose": "^5.2.0",
-    "nitropack": "^2.8.1"
+    "nitropack": "^2.13.4"
   },
   "devDependencies": {
     "@typescript-eslint/eslint-plugin": "^6.7.0",
